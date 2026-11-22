@@ -1,17 +1,16 @@
-# Repository settings, applied by the Probot "Settings" app.
-# https://github.com/repository-settings/app
+# Repository configuration, managed by the Settings app
+# (https://github.com/repository-settings/app). The shared defaults come from
+# regulad/.github; this file sets only what is this repository's own.
+_extends: .github
 
 repository:
   name: news_mail
-  description: "Nextcloud app that mails each News user their unread feed entries, one mail per feed, and marks them read"
-  topics: nextcloud, nextcloud-app, nextcloud-news, rss, atom, feed-reader, email, email-notifications, php, self-hosted
-
+  description: >-
+    Nextcloud app that mails each News user their unread feed entries, one mail per feed, and marks them read
+  homepage: ""
   private: false
-
-  has_issues: true
-  has_projects: false
-  has_wiki: false
-  has_downloads: false
-  has_discussions: false
-
+  # Topics: comma-and-space separated string, NOT a YAML list.
+  topics: nextcloud, nextcloud-app, nextcloud-news, rss, atom, feed-reader, email, email-notifications, php, self-hosted
   default_branch: master
+
+  has_downloads: false
