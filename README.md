@@ -42,6 +42,12 @@ sudo -u www-data php occ app:enable news_mail
 Only `appinfo/` and `lib/` are the app; the rest of the repository can be left
 out of the copy.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate
+the iteration of this project.
+
 ## License
 
 [AGPL-3.0-or-later](LICENSE.md).
